@@ -14,7 +14,7 @@ void loginCustomer() {
       int cstmr_id = int.parse(stdin.readLineSync()!);
       clearTerminal();
       if (!customers.any((element) => element.cstmr_id == cstmr_id)) {
-        print('Customer not found at ID : $cstmr_id');
+        print('Customer not found at : $cstmr_id');
         continue;
       }
       customerLoggedPage(cstmr_id);
