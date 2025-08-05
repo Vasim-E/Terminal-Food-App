@@ -1,0 +1,24 @@
+ - resutarent section - 
+resturarent report
+
+- admin - 
+ --- admin customer ---
+
+ print all customers 
+
+ --- admin resturent ---
+
+ print all restuarents 
+ see reports
+
+ --- admin product ---
+ print all product
+ make active and non active
+
+ --- admin delivery boy ---
+ print all delivery boys 
+ see all sales
+
+ --- sales ---
+ total sale by App
+
